@@ -1,0 +1,21 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class DetailTransaksi extends Model
+{
+    protected $table = 'detail_transaksi';
+    public $timestamps = false;
+    protected $fillable = [
+        'id_transaksi',
+        'id_barang',
+        'jumlah',
+        'harga',
+        'subtotal',
+        'kondisi_kembali',
+        'catatan_rusak',
+        'tanggal_dikembalikan'
+    ];
+}
